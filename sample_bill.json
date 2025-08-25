@@ -1,0 +1,15 @@
+[
+    {
+        "order_id": 1,
+        "items": [
+            {"item_name": "Burger", "quantity": 2, "price": 100, "gst": 5},
+            {"item_name": "Coke", "quantity": 1, "price": 50, "gst": 5}
+        ],
+        "subtotal": 250,
+        "gst": 12.5,
+        "discount": 0,
+        "total": 262.5,
+        "payment_method": "Cash",
+        "order_type": "DineIn"
+    }
+]

@@ -1,0 +1,2 @@
+order_id,order_type,payment_method,subtotal,gst,discount,total,order_date
+1,DineIn,Cash,250,12.5,0,262.5,2025-08-24
